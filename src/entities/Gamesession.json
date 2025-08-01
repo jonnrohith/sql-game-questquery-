@@ -1,0 +1,47 @@
+{
+    "name": "GameSession",
+    "type": "object",
+    "properties": {
+      "game_type": {
+        "type": "string",
+        "enum": [
+          "query_builder",
+          "detective",
+          "speed_challenge",
+          "playground"
+        ],
+        "description": "Type of game played"
+      },
+      "difficulty": {
+        "type": "string",
+        "enum": [
+          "beginner",
+          "intermediate",
+          "advanced"
+        ],
+        "description": "Game difficulty level"
+      },
+      "score": {
+        "type": "number",
+        "description": "Points earned in this session"
+      },
+      "queries_attempted": {
+        "type": "number",
+        "description": "Number of queries attempted"
+      },
+      "queries_correct": {
+        "type": "number",
+        "description": "Number of correct queries"
+      },
+      "time_spent": {
+        "type": "number",
+        "description": "Time spent in minutes"
+      },
+      "completed": {
+        "type": "boolean",
+        "default": false,
+        "description": "Whether the session was completed"
+      }
+    },
+    "required": []
+  }

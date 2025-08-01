@@ -1,0 +1,70 @@
+{
+    "name": "UserProgress",
+    "type": "object",
+    "properties": {
+      "total_points": {
+        "type": "number",
+        "default": 0,
+        "description": "Total points earned"
+      },
+      "current_level": {
+        "type": "number",
+        "default": 1,
+        "description": "Current player level"
+      },
+      "games_completed": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of completed game IDs"
+      },
+      "achievements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "earned_date": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "points": {
+              "type": "number"
+            }
+          }
+        },
+        "description": "Earned achievements"
+      },
+      "game_stats": {
+        "type": "object",
+        "properties": {
+          "query_builder_completed": {
+            "type": "number",
+            "default": 0
+          },
+          "detective_cases_solved": {
+            "type": "number",
+            "default": 0
+          },
+          "speed_challenges_won": {
+            "type": "number",
+            "default": 0
+          },
+          "total_queries_written": {
+            "type": "number",
+            "default": 0
+          }
+        }
+      }
+    },
+    "required": []
+  }
